@@ -1,0 +1,11 @@
+{
+  "id": "cuytv-plugin-own-server",
+  "name": "Mi servidor",
+  "version": "0.1.0",
+  "apiVersion": 35,
+  "entry": "provider.mjs",
+  "doors": [
+    "home.getRows",
+    "catalog.search"
+  ]
+}
